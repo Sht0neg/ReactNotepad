@@ -1,0 +1,15 @@
+import Button from "../common/Button";
+import { useState } from "react";
+
+function Counter(){
+    const [count, setCount] = useState(0);
+
+    return(
+        <div>
+            <h1>{count}</h1>
+            <Button label="+1" click={() => setCount(count + 1)}></Button>
+        </div>
+    )
+}
+
+export default Counter
